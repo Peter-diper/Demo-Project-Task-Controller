@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn {
+  @apply trans-border rounded-sm border-b bg-neutral-200 px-2 py-1 font-semibold text-neutral-500 outline-none focus:border-b focus:border-black;
+}
+
+.trans-border {
+  transition: border 200ms;
+}
